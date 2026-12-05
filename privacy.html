@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi - Rabay Print</title>
+<style>
+  :root { color-scheme: light dark; --bg:#ffffff; --fg:#1b1b1b; --accent:#0da79b; --muted:#5f6b6a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#101617; --fg:#e8eeee; --muted:#9db0ae; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.6; }
+  main { max-width:720px; margin:0 auto; padding:24px 18px 48px; }
+  h1 { color:var(--accent); margin-bottom:4px; }
+  h2 { margin-top:28px; }
+  .muted { color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kebijakan Privasi Rabay Print</h1>
+  <p class="muted">Terakhir diperbarui: 5 Desember 2026</p>
+
+  <h2>Data yang diproses</h2>
+  <ul>
+    <li><b>Gambar bukti transfer</b> yang dibagikan pengguna ke aplikasi. Teksnya dibaca dengan OCR di dalam perangkat (ML Kit on-device). Gambar tidak dikirim ke server mana pun oleh aplikasi ini.</li>
+    <li><b>Riwayat transaksi dan pengaturan</b> (nama, bank, nomor rekening, nominal, waktu, pengaturan struk dan printer) disimpan hanya di penyimpanan lokal perangkat pengguna.</li>
+  </ul>
+
+  <h2>Fitur opsional: cadangan ke Google Drive</h2>
+  <p>Jika pengguna menghubungkan akun Google, aplikasi meminta izin <code>https://www.googleapis.com/auth/drive.file</code>. Izin ini dipakai hanya untuk membuat folder bernama "Rabay Print" dan mengunggah file cadangan (.rabay) yang dibuat oleh aplikasi ke Google Drive milik pengguna itu sendiri. Dengan izin ini aplikasi tidak dapat membaca, mengubah, atau menghapus file lain di Drive pengguna.</p>
+  <p>Data dikirim langsung dari perangkat pengguna ke Google Drive pengguna. Pengembang tidak menerima, menyimpan, atau mengakses data tersebut. Alamat email akun yang terhubung hanya disimpan di perangkat untuk ditampilkan di aplikasi.</p>
+  <p>Penggunaan dan pengalihan informasi yang diterima dari Google API oleh Rabay Print mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan API Google</a>, termasuk persyaratan Penggunaan Terbatas (Limited Use).</p>
+
+  <h2>Berbagi data</h2>
+  <p>Kami tidak menjual, menyewakan, atau membagikan data pengguna kepada pihak ketiga. Aplikasi tidak memakai iklan atau analitik.</p>
+
+  <h2>Pengendalian dan penghapusan data</h2>
+  <ul>
+    <li>Pengguna dapat memutus akun Google kapan saja lewat tombol "Putuskan akun" di aplikasi, atau mencabut izin di <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>File cadangan di Google Drive dapat dihapus langsung oleh pengguna dari Drive-nya.</li>
+    <li>Menghapus (uninstall) aplikasi menghapus seluruh data lokal aplikasi dari perangkat.</li>
+  </ul>
+
+  <h2>Kontak</h2>
+  <p>Rabay Cellular, Gading Serpong, Tangerang. Email: <a href="mailto:EMAIL-ANDA@gmail.com">EMAIL-ANDA@gmail.com</a></p>
+
+  <hr>
+  <h2>English summary</h2>
+  <p>Rabay Print processes receipt images and transaction history only on the user's device. The optional Google Drive backup uses the <code>drive.file</code> scope to create a "Rabay Print" folder and upload .rabay backup files to the user's own Drive; the developer never receives this data. Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data is not sold or shared. Users can disconnect the account in the app or revoke access at myaccount.google.com/permissions.</p>
+</main>
+</body>
+</html>
